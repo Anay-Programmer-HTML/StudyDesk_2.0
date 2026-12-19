@@ -41,7 +41,7 @@ StudyDesk_2.0/
 ### Running the Application
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Anay-Programmer-HTML/StudyDesk_2.0
    cd StudyDesk_2.0
    ```
 2. **Start the application:**
